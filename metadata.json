@@ -1,0 +1,8 @@
+{
+  "name": "NexFin Assistente Financeiro da Notorius",
+  "description": "Um assistente financeiro inteligente que usa IA para categorizar despesas a partir de voz, texto e fotos de recibos, apresentando painéis abrangentes e rastreamento de metas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
